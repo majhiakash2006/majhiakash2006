@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=200&section=header&text=YOUR_USERNAME&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=☕%20Java%20Developer%20in%20Making%20%7C%20DSA%20Learner&descAlignY=60&descSize=17" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=gradient&customColorList=12,20,24&height=200&section=header&text=Akash%20Majhi&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=☕%20Java%20Developer%20in%20Making%20%7C%20DSA%20Learner&descAlignY=60&descSize=17" width="100%"/>
 
 <br/>
 
@@ -8,9 +8,9 @@
 
 <br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=YOUR_USERNAME&label=👀+Profile+Views&color=blueviolet&style=for-the-badge)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers&style=for-the-badge&color=blue&logo=github)
-![Stars](https://img.shields.io/github/stars/YOUR_USERNAME?label=Total+Stars&style=for-the-badge&color=yellow&logo=github)
+![Profile Views](https://komarev.com/ghpvc/?username=majhiakash2006&label=👀+Profile+Views&color=blueviolet&style=for-the-badge)
+![Followers](https://img.shields.io/github/followers/majhiakash2006?label=Followers&style=for-the-badge&color=blue&logo=github)
+![Stars](https://img.shields.io/github/stars/majhiakash2006?label=Total+Stars&style=for-the-badge&color=yellow&logo=github)
 
 </div>
 
@@ -20,7 +20,7 @@
 
 ```java
 public class Developer {
-    String name = "YOUR_USERNAME";
+    String name = "Akash Majhi";
     String role = "Computer Science Engineering Student";
     String[] learning = {"Java", "DSA", "Problem Solving"};
     String goal = "Software Engineer";
