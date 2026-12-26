@@ -17,8 +17,7 @@
 ---
 
 ## 👨‍💻 About Me
-
-```java
+``` Java
 public class Developer {
     String name = "Akash Majhi";
     String role = "Computer Science Engineering Student";
